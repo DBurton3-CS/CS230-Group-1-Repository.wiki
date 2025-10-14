@@ -1,1 +1,1 @@
-Part 1: [Ethical Business Plan](https://github.com/DBurton3-CS/CS230-Group-1-Repository/blob/89e9785fbcee150fa8c403256dc48087d0c1597d/COMP230%20-%20Group%20%231%20Entrepreneur%20Report.pdf "Ethical Business Plan PDF)
+Section 1: [Ethical Business Plan](https://github.com/DBurton3-CS/CS230-Group-1-Repository/blob/89e9785fbcee150fa8c403256dc48087d0c1597d/COMP230%20-%20Group%20%231%20Entrepreneur%20Report.pdf "Ethical Business Plan PDF")
