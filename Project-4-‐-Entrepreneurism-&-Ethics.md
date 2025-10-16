@@ -1,1 +1,1 @@
-Section 1: [Ethical Business Plan](https://github.com/DBurton3-CS/CS230-Group-1-Repository/blob/d06511bb91c30a6ba223dc2b7de85cdc340d192f/Project-4-Section-1.pdf "Ethical Business Plan PDF")
+Section 1: [Ethical Business Plan](https://github.com/DBurton3-CS/CS230-Group-1-Repository/blob/96e8e3caa697b6e7edcad2bdfaef822f7ef9f278/Project-4-Section-1.pdf "Ethical Business Plan PDF")
