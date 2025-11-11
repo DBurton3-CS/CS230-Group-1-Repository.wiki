@@ -10,9 +10,9 @@ Individual Sections Can Be Accessed Below:
 
 > ### Section 1: [Ethical Business Plan](https://github.com/DBurton3-CS/CS230-Group-1-Repository/blob/96e8e3caa697b6e7edcad2bdfaef822f7ef9f278/Project-4-Section-1.pdf "Ethical Business Plan PDF")
 
-> ### Section 2: [Cultural Policy] 
+> ### Section 2: [Cultural Policy](https://github.com/DBurton3-CS/CS230-Group-1-Repository/blob/f8e31383451275ccd62af89f6caf58b3393b2e5b/Cultural%20Policy.pdf "Cultural Policy PDF")
 
-> ### Section 3: [Ethics Policy]
+> ### Section 3: [Ethics Policy](https://github.com/DBurton3-CS/CS230-Group-1-Repository/blob/f8e31383451275ccd62af89f6caf58b3393b2e5b/Ethics%20Policy.pdf "Ethics Policy PDF")
 
 > ### Section 4: [YouTube Presentation]
 
