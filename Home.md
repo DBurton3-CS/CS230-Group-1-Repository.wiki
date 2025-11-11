@@ -4,7 +4,7 @@
 
 ---
 
-## Welcome to [MacroBlock](https://github.com/DBurton3-CS/CS230-Group-1-Repository/blob/main/Test%20PDF.pdf "Test PDF Link")!
+## Welcome to [MacroBlock](https://github.com/DBurton3-CS/CS230-Group-1-Repository/wiki/Project-4-%E2%80%90-Entrepreneurism-&-Ethics)!
 
 **Macroblock** is dedicated to providing every asset needed for a game designer to build their own world, and their own story, block by block.
 
