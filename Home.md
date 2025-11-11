@@ -1,12 +1,9 @@
-[ Welcome to the CS230-Group-1-Repository wiki. Group 1 consists of: ]
-
-* Kauri Mansfield
-* David Burton
-* Sagan Chowdhury
+> > #### [ This is the CS230-Group-1-Repository wiki. Group 1 consists of: ]
+> > ##### Kauri Mansfield * David Burton * Sagan Chowdhury
 
 ------------------------------------------------------------------------
 
-Welcome to [MacroBlock's](https://github.com/DBurton3-CS/CS230-Group-1-Repository/blob/main/Test%20PDF.pdf "Test PDF Link") home page!
+## Welcome to [MacroBlock](https://github.com/DBurton3-CS/CS230-Group-1-Repository/blob/main/Test%20PDF.pdf "Test PDF Link")!
 
 **Macroblock** is dedicated to providing every asset needed for any game designer to build their own world, and their own story, block by block.
 
