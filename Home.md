@@ -1,5 +1,5 @@
-> > #### [ This is the CS230-Group-1-Repository wiki. Group 1 consists of: ]
-> > ##### Kauri Mansfield * David Burton * Sagan Chowdhury
+> ### This is the CS230-Group-1-Repository wiki. Group 1 consists of:
+> ##### Kauri Mansfield * David Burton * Sagan Chowdhury
 
 ------------------------------------------------------------------------
 
