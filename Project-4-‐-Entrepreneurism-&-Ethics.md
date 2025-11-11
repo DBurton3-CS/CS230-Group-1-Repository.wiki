@@ -1,8 +1,8 @@
-# Macroblock: Entrepreneurism & Ethics
+# MacroBlock: Entrepreneurism & Ethics
 
 Our company values transparency and a public image that conveys current beliefs and goals.
 
-You can learn current information about our company by viewing our (mission statement / company pdf / overall breakdown).
+You can learn current information about our company by viewing our [Company Report] [Full Project 4].
 
 ---
 
