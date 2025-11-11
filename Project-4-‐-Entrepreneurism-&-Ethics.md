@@ -2,7 +2,8 @@
 
 Our company values transparency and a public image that conveys current beliefs and goals.
 
-You can learn current information about our company by viewing our [Company Report] [Full Project 4].
+You can learn current information about our company by viewing our [Company Report](https://github.com/user-attachments/files/23487670/Test.1.docx)
+ [**Full Project 4**].
 
 ---
 
@@ -17,5 +18,3 @@ Individual Sections Can Be Accessed Below:
 > ### Section 4: [YouTube Presentation]
 
 ---
-
-[Test.docx](https://github.com/user-attachments/files/23477797/Test.docx)
