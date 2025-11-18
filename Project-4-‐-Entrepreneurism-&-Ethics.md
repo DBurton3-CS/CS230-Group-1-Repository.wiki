@@ -15,6 +15,6 @@ Individual Sections Can Be Accessed Below:
 
 > #### Section 3: [Ethics Policy](https://github.com/DBurton3-CS/CS230-Group-1-Repository/blob/f8e31383451275ccd62af89f6caf58b3393b2e5b/Ethics%20Policy.pdf "Ethics Policy PDF")
 
-> #### Section 4: [YouTube Presentation](https://www.youtube.com/watch?v=bNnfuvC1LlU "Filler YouTube Link)
+> #### Section 4: [YouTube Presentation](https://www.youtube.com/watch?v=bNnfuvC1LlU "Filler YouTube Link")
 
 ---
