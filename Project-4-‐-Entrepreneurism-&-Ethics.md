@@ -16,4 +16,5 @@ Individual Sections Can Be Accessed Below:
 
 > #### Section 4: [YouTube Presentation](https://youtu.be/yiB7UTYw_4Q "Presentation Link")
 
+> #### Section 5: [References](https://github.com/DBurton3-CS/CS230-Group-1-Repository/blob/b307e3e245c1f59e04e44479eb6f8e8ecf6583d7/P4%20References.pdf "References")
 ---
