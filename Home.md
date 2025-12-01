@@ -2,7 +2,7 @@
 > 
 > Group 1 consists of Kauri Mansfield, David Burton, and Sagan Chowdhury
 > 
-> Access the full PDF here: [ Project 4 PDF ](https://github.com/DBurton3-CS/CS230-Group-1-Repository/blob/db18e7f5fc6b0e0695355bb2fd905f10727950ec/P4%20-%20Full%20PDF%20%5BDraft%5D.pdf)
+> Access the full PDF here: [ Project 4 PDF ](https://github.com/DBurton3-CS/CS230-Group-1-Repository/blob/b307e3e245c1f59e04e44479eb6f8e8ecf6583d7/P4%20Full%20PDF.pdf)
 > 
 ---
 
@@ -14,4 +14,4 @@ Utilizing our new **_Aether Engine_**, its never been easier to begin character,
 
 Click here: [Project 4](https://github.com/DBurton3-CS/CS230-Group-1-Repository.wiki.git)
 
-> And welcome to the **Macroblock** family.
+> And welcome to the **MacroBlock** family.
